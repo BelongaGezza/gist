@@ -20,7 +20,7 @@ jobs:
       # `check advisories` now genuinely runs instead of erroring out before
       # it can — and finds real, previously-invisible findings; see the
       # commit that bumps this for the follow-up register entry.
-      - uses: EmbarkStudios/cargo-deny-action@3c6349835b2b7b196a839186cb8b78e02f7b5f25  # v2.1.1
+      - uses: EmbarkStudios/cargo-deny-action@81891abc19297b21343b15ef67dc61e4aea74fda  # v2.1.4
       - name: Install cargo-audit
         run: cargo install cargo-audit --locked
       - run: cargo audit
