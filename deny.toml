@@ -33,6 +33,10 @@ ignore = [
     # shipped artefact's runtime path. Accepted 2026-10-24; revisit when
     # uniffi/askama drop it.
     "RUSTSEC-2026-0374",
+    # RUSTSEC-2026-0543: chrono unmaintained, no safe upgrade. Transitive via
+    # pdfium-render <- gist-parse-pdf. Accepted 2026-12-28 to unblock CI;
+    # revisit when pdfium-render replaces chrono (e.g. with jiff or time).
+    "RUSTSEC-2026-0543",
 ]
 
 [bans]
